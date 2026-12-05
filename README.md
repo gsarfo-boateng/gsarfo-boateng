@@ -56,13 +56,11 @@ reproducible workflows for:
 
 I developed of [APAURA](https://github.com/gsarfo-boateng/APAURA), [PeakLocus](https://github.com/gsarfo-boateng/PeakLocus), and [Splice2Protein](https://github.com/gsarfo-boateng/splice2protein).
 
-| Tool | What it does
+**APAURA:** Analyzes alternative polyadenylation across bulk short-read, long-read, direct RNA, and single-cell datasets. It characterizes poly(A) site usage, tandem 3' UTR changes, alternative last exons, and intronic polyadenylation.
 
-**APAURA** | Analyzes alternative polyadenylation across bulk short-read, long-read, direct RNA, and single-cell datasets. It characterizes poly(A) site usage, tandem 3' UTR changes, alternative last exons, and intronic polyadenylation.
+**PeakLocus:** Annotates sequencing peaks to help researchers interpret where enrichment occurs relative to genes and transcript features.
 
-**PeakLocus** | Annotates sequencing peaks to help researchers interpret where enrichment occurs relative to genes and transcript features.
-
-**Splice2Protein** | Maps alternative splicing events to predicted protein sequence changes, connecting RNA-level observations to their potential coding consequences.
+**Splice2Protein:** Maps alternative splicing events to predicted protein sequence changes, connecting RNA-level observations to their potential coding consequences.
 
 ---
 
