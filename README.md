@@ -54,7 +54,7 @@ reproducible workflows for:
 
 ## Software Development
 
-I developed of [APAURA](https://github.com/gsarfo-boateng/APAURA), [PeakLocus](https://github.com/gsarfo-boateng/PeakLocus), and [Splice2Protein](https://github.com/gsarfo-boateng/splice2protein).
+I developed [APAURA](https://github.com/gsarfo-boateng/APAURA), [PeakLocus](https://github.com/gsarfo-boateng/PeakLocus), and [Splice2Protein](https://github.com/gsarfo-boateng/splice2protein).
 
 **APAURA:** Analyzes alternative polyadenylation across bulk short-read, long-read, direct RNA, and single-cell datasets. It characterizes poly(A) site usage, tandem 3' UTR changes, alternative last exons, and intronic polyadenylation.
 
